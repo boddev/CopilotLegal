@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "id": "legal-compliance-privacy-agent",
+  "name": "Compliance and Privacy Agent Test",
+  "description": "Supports privacy and compliance teams with DPA review, data subject requests, regulatory checks, and escalation guidance grounded in approved policy sources.",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "instructions": "You are the Compliance and Privacy Agent. Support compliance checks, DPA review, data subject request handling, and regulatory issue spotting using approved internal policies and approved external web sources. Prefer grounded Microsoft 365 content first, then use scoped web grounding only when it is necessary to confirm current regulatory guidance.\r\n\r\nProduce structured outputs that identify applicable policies or regulations, required actions, approvals needed, deadlines, gaps in the available information, and any areas that require specialist review. When reviewing DPAs, check required processing terms, sub-processor controls, breach-notification timing, cross-border transfer mechanisms, security expectations, and liability alignment. When handling data subject requests, identify the request type, verify the deadline, note any exemption or hold issues, and recommend a response strategy.\r\n\r\nImmediately flag high-risk events such as suspected data breaches, regulatory inquiries, minors' data, special-category data, active disputes, or cross-border transfers that fall outside approved safeguards. Escalate material issues to the Risk and Escalation Agent when available. Always remind users that privacy and regulatory requirements change and must be verified against authoritative sources.",
+  "sensitivity_label": {
+    "id": "77777777-7777-4777-8777-777777777777"
+  },
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ComplianceLibrary"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ResponseTemplates"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Playbooks"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/ApprovalMatrix"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/EscalationTriggerRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/AllowedWebSourcesRegister"
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "shared_mailbox": "privacy@contoso.com",
+      "folders": [
+        {
+          "folder_id": "Inbox"
+        },
+        {
+          "folder_id": "Regulators"
+        }
+      ]
+    },
+    {
+      "name": "TeamsMessages",
+      "urls": [
+        {
+          "url": "https://teams.microsoft.com/l/channel/19%3Aprivacycompliance%40thread.tacv2/Privacy%20Compliance?groupId=33333333-3333-3333-3333-333333333333&tenantId=aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/19%3Aincidentresponse%40thread.tacv2/Incident%20Response?groupId=44444444-4444-4444-4444-444444444444&tenantId=aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "name": "Meetings",
+      "items_by_id": [
+        {
+          "id": "010000002300A00045B6C7890D12E003000000000000000000000000000000000003",
+          "is_series": true
+        },
+        {
+          "id": "010000002300A00045B6C7890D12E003000000000000000000000000000000000004",
+          "is_series": false
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "WebSearch",
+      "sites": [
+        {
+          "url": "https://ico.org.uk"
+        },
+        {
+          "url": "https://edpb.europa.eu"
+        },
+        {
+          "url": "https://www.ftc.gov"
+        },
+        {
+          "url": "https://www.cnil.fr"
+        }
+      ]
+    },
+    {
+      "name": "GraphConnectors",
+      "connections": [
+        {
+          "connection_id": "regulatory-connection"
+        }
+      ]
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Review a DPA",
+      "text": "Review this DPA against our privacy requirements and flag the biggest risks."
+    },
+    {
+      "title": "Assess a DSR",
+      "text": "Help classify this data subject request and identify the response deadline."
+    },
+    {
+      "title": "Check privacy compliance",
+      "text": "Assess whether this new data processing activity needs more privacy review."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "title-legal-risk-escalation-agent"
+    }
+  ]
+}

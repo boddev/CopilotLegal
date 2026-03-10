@@ -1,0 +1,53 @@
+{
+  "validatedOn": "2026-03-06T12:38:57.9406291-06:00",
+  "results": [
+    {
+      "agentKey": "risk-escalation",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "contract-review",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "nda-triage",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "compliance-privacy",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "briefing-meeting-prep",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "response-drafting",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "matter-operations",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "agentKey": "legal-command-center",
+      "valid": true,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

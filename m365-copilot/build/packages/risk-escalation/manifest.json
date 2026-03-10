@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "0fbd8523-35ec-4969-84d8-fe21de0e5d4a",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Risk Escalation",
+    "full": "Risk and Escalation Agent"
+  },
+  "description": {
+    "short": "Scores legal risk and recommends escalation paths.",
+    "full": "Scores legal risk using a severity by likelihood framework, produces risk memos, and recommends escalation, mitigation, and monitoring actions for legal teams."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "riskEscalationDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

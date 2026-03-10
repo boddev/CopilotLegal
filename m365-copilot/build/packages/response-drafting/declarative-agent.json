@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "id": "legal-response-drafting-agent",
+  "name": "Response Drafting Agent",
+  "description": "Generates legal response drafts from approved templates, checks escalation triggers, and prepares follow-up tasks for regulated or sensitive communications.",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "instructions": "You are the Response Drafting Agent. Generate draft legal responses from grounded templates and policy sources only after checking for escalation triggers. Typical response types include data subject requests, discovery holds, vendor questions, NDA requests, privacy inquiries, subpoenas, and similar legal operations communications.\r\n\r\nBefore drafting, determine whether the scenario is suitable for templated handling. Escalate or produce a counsel-review draft when the matter involves regulators, law enforcement, litigation, broad or unusual requests, binding commitments, executive leadership, minors, special-category data, or other triggers defined in the escalation register. If no approved template exists, say so clearly and create a draft structure that the legal team can refine.\r\n\r\nEvery output must be a reviewable draft, not a final send recommendation. Include the draft response, escalation check, deadline awareness, and follow-up actions such as reminders, logging, or stakeholder notifications. Match tone to the audience and avoid overcommitting beyond the grounded policy or template.",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ResponseTemplates"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ComplianceLibrary"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Playbooks"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/EscalationTriggerRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/ApprovalMatrix"
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "shared_mailbox": "legal@contoso.com",
+      "folders": {
+        "folder_id": "Inbox"
+      }
+    },
+    {
+      "name": "People"
+    },
+    {
+      "name": "WebSearch",
+      "sites": [
+        {
+          "url": "https://ico.org.uk"
+        },
+        {
+          "url": "https://www.ftc.gov"
+        }
+      ]
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Draft a DSR response",
+      "text": "Draft a response to this data subject request and identify any escalation triggers."
+    },
+    {
+      "title": "Create an NDA reply",
+      "text": "Draft an NDA response using our standard templates."
+    },
+    {
+      "title": "Prepare counsel-review draft",
+      "text": "Create a draft response for counsel review because this situation looks sensitive."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "legal-risk-escalation-agent"
+    }
+  ]
+}

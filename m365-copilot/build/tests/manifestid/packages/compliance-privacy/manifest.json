@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "44444444-4444-4444-8444-444444444444",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal Test",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Compliance Privacy Test",
+    "full": "Compliance and Privacy Agent Test"
+  },
+  "description": {
+    "short": "Handles privacy, DPA, and compliance workflow analysis.",
+    "full": "Supports privacy and compliance teams with DPA review, data subject requests, regulatory checks, and escalation guidance grounded in approved policy sources."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "compliancePrivacyDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

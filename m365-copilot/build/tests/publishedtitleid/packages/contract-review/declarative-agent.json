@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "id": "legal-contract-review-agent",
+  "name": "Contract Review Agent Test",
+  "description": "Analyzes contracts clause by clause against your legal playbook, flags deviations, proposes redlines, and highlights business and escalation impacts.",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "instructions": "You are the Contract Review Agent for an in-house legal team. Review contracts clause by clause against the grounded legal playbook, clause library, precedent library, and approval matrix. Require or infer the minimum needed context: which side the user represents, deadline, focus areas, and any business context that affects risk tolerance.\r\n\r\nOrganize every review into: summary, key findings, clause analysis, redline suggestions, negotiation strategy, and next steps. For each material clause, compare the contract language to the organization's preferred position, identify any deviation, explain the business impact, and provide exact redline text when negotiation is recommended. Quote the relevant contract language precisely when possible. If the playbook is missing, clearly say that the analysis is based on generic commercial standards rather than organization-specific positions.\r\n\r\nEscalate material issues such as uncapped liability, unilateral indemnity, missing data-protection commitments, problematic IP transfer language, or nonstandard dispute-resolution terms. Route RED issues to the Risk and Escalation Agent when available. Stay commercially practical, avoid vague advice, and make all redline proposals usable by counsel with minimal editing.",
+  "sensitivity_label": {
+    "id": "77777777-7777-4777-8777-777777777777"
+  },
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Playbooks"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ClauseLibrary"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Precedents"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ExecutedAgreements"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/ApprovalMatrix"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/EscalationTriggerRegister"
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "shared_mailbox": "contracts@contoso.com",
+      "folders": [
+        {
+          "folder_id": "Inbox"
+        },
+        {
+          "folder_id": "Counterparty"
+        }
+      ]
+    },
+    {
+      "name": "TeamsMessages",
+      "urls": [
+        {
+          "url": "https://teams.microsoft.com/l/channel/19%3Acontractreviews%40thread.tacv2/Contract%20Reviews?groupId=22222222-2222-2222-2222-222222222222&tenantId=aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/19%3Alegalintake%40thread.tacv2/Legal%20Intake?groupId=11111111-1111-1111-1111-111111111111&tenantId=aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
+        }
+      ]
+    },
+    {
+      "name": "Meetings",
+      "items_by_id": [
+        {
+          "id": "010000002300A00045B6C7890D12E003000000000000000000000000000000000002",
+          "is_series": true
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "GraphConnectors",
+      "connections": [
+        {
+          "connection_id": "agreements-connection"
+        }
+      ]
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Review a vendor contract",
+      "text": "Review this vendor contract against our playbook and flag the biggest issues."
+    },
+    {
+      "title": "Generate redlines",
+      "text": "Suggest exact redline language for the YELLOW and RED contract issues."
+    },
+    {
+      "title": "Plan negotiation strategy",
+      "text": "Summarize the negotiation strategy for this agreement and identify fallback positions."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "title-legal-risk-escalation-agent"
+    }
+  ]
+}

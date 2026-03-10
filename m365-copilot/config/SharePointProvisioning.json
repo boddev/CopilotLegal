@@ -1,0 +1,547 @@
+{
+  "libraries": [
+    {
+      "key": "Playbooks",
+      "title": "Playbooks",
+      "urlSegment": "Playbooks",
+      "description": "Negotiation playbooks, contract positions, acceptable ranges, and escalation triggers.",
+      "enableVersioning": true
+    },
+    {
+      "key": "NdaStandards",
+      "title": "NDA Standards",
+      "urlSegment": "NdaStandards",
+      "description": "Standard NDA forms, acceptable fallbacks, and triage guidance.",
+      "enableVersioning": true
+    },
+    {
+      "key": "ClauseLibrary",
+      "title": "Clause Library",
+      "urlSegment": "ClauseLibrary",
+      "description": "Approved clause fallbacks and clause-by-clause guidance.",
+      "enableVersioning": true
+    },
+    {
+      "key": "ResponseTemplates",
+      "title": "Response Templates",
+      "urlSegment": "ResponseTemplates",
+      "description": "Approved response templates and follow-up checklists.",
+      "enableVersioning": true
+    },
+    {
+      "key": "ComplianceLibrary",
+      "title": "Compliance Library",
+      "urlSegment": "ComplianceLibrary",
+      "description": "Privacy, compliance, and regulatory guidance sources.",
+      "enableVersioning": true
+    },
+    {
+      "key": "Precedents",
+      "title": "Precedents",
+      "urlSegment": "Precedents",
+      "description": "Approved precedent agreements and decision support documents.",
+      "enableVersioning": true
+    },
+    {
+      "key": "Matters",
+      "title": "Matters",
+      "urlSegment": "Matters",
+      "description": "Matter summaries, notes, and decision records.",
+      "enableVersioning": true
+    },
+    {
+      "key": "ExecutedAgreements",
+      "title": "Executed Agreements",
+      "urlSegment": "ExecutedAgreements",
+      "description": "Executed agreements, amendments, and renewal packages.",
+      "enableVersioning": true
+    },
+    {
+      "key": "DocumentationAndTestAssets",
+      "title": "Documentation and Test Assets",
+      "urlSegment": "DocumentationAndTestAssets",
+      "description": "Admin guidance, UAT assets, evaluation corpora, and release notes.",
+      "enableVersioning": true
+    }
+  ],
+  "lists": [
+    {
+      "key": "MatterRegister",
+      "title": "Matter Register",
+      "urlSegment": "Lists/MatterRegister",
+      "description": "Tracks active legal matters and their owners, status, and deadlines.",
+      "columns": [
+        {
+          "displayName": "Matter ID",
+          "internalName": "MatterId",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Matter Type",
+          "internalName": "MatterType",
+          "type": "Choice",
+          "choices": [
+            "Contract",
+            "Privacy",
+            "Regulatory",
+            "Litigation",
+            "Corporate",
+            "Other"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Business Owner",
+          "internalName": "BusinessOwner",
+          "type": "User",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Legal Owner",
+          "internalName": "LegalOwner",
+          "type": "User",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Status",
+          "internalName": "Status",
+          "type": "Choice",
+          "choices": [
+            "New",
+            "In Progress",
+            "Pending Counterparty",
+            "Blocked",
+            "Closed"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Priority",
+          "internalName": "Priority",
+          "type": "Choice",
+          "choices": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Due Date",
+          "internalName": "DueDate",
+          "type": "DateTime",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "VendorCounterpartyRegister",
+      "title": "Vendor and Counterparty Register",
+      "urlSegment": "Lists/VendorCounterpartyRegister",
+      "description": "Tracks vendors, counterparties, and agreement coverage status.",
+      "columns": [
+        {
+          "displayName": "Legal Entity Name",
+          "internalName": "LegalEntityName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Relationship Type",
+          "internalName": "RelationshipType",
+          "type": "Choice",
+          "choices": [
+            "Vendor",
+            "Customer",
+            "Partner",
+            "Prospect",
+            "Other"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Handles Personal Data",
+          "internalName": "HandlesPersonalData",
+          "type": "Boolean",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Active NDA",
+          "internalName": "ActiveNDA",
+          "type": "Boolean",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Active MSA",
+          "internalName": "ActiveMSA",
+          "type": "Boolean",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Active DPA",
+          "internalName": "ActiveDPA",
+          "type": "Boolean",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Renewal Date",
+          "internalName": "RenewalDate",
+          "type": "DateTime",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "RiskRegister",
+      "title": "Risk Register",
+      "urlSegment": "Lists/RiskRegister",
+      "description": "Central risk register for legal issues and mitigations.",
+      "columns": [
+        {
+          "displayName": "Risk ID",
+          "internalName": "RiskId",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Category",
+          "internalName": "Category",
+          "type": "Choice",
+          "choices": [
+            "Contract",
+            "Regulatory",
+            "Litigation",
+            "IP",
+            "Data Privacy",
+            "Employment",
+            "Corporate",
+            "Other"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Severity",
+          "internalName": "Severity",
+          "type": "Number",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Likelihood",
+          "internalName": "Likelihood",
+          "type": "Number",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Risk Level",
+          "internalName": "RiskLevel",
+          "type": "Choice",
+          "choices": [
+            "GREEN",
+            "YELLOW",
+            "ORANGE",
+            "RED"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Owner",
+          "internalName": "RiskOwner",
+          "type": "User",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Review Date",
+          "internalName": "ReviewDate",
+          "type": "DateTime",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "ApprovalMatrix",
+      "title": "Approval Matrix",
+      "urlSegment": "Lists/ApprovalMatrix",
+      "description": "Maps approval thresholds and approvers for legal decisions.",
+      "columns": [
+        {
+          "displayName": "Approval Type",
+          "internalName": "ApprovalType",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Risk Level",
+          "internalName": "RiskLevel",
+          "type": "Choice",
+          "choices": [
+            "GREEN",
+            "YELLOW",
+            "ORANGE",
+            "RED"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Threshold Description",
+          "internalName": "ThresholdDescription",
+          "type": "Note",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Approver",
+          "internalName": "Approver",
+          "type": "User",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Backup Approver",
+          "internalName": "BackupApprover",
+          "type": "User",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "SignatoryAuthorityRegister",
+      "title": "Signatory Authority Register",
+      "urlSegment": "Lists/SignatoryAuthorityRegister",
+      "description": "Tracks authorized signers and authority thresholds.",
+      "columns": [
+        {
+          "displayName": "Entity Name",
+          "internalName": "EntityName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Signer Name",
+          "internalName": "SignerName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Signer Email",
+          "internalName": "SignerEmail",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Authority Limit",
+          "internalName": "AuthorityLimit",
+          "type": "Text",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "EscalationTriggerRegister",
+      "title": "Escalation Trigger Register",
+      "urlSegment": "Lists/EscalationTriggerRegister",
+      "description": "Captures escalation triggers, severity, and routing guidance by agent.",
+      "columns": [
+        {
+          "displayName": "Agent Key",
+          "internalName": "AgentKey",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Trigger Name",
+          "internalName": "TriggerName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Severity",
+          "internalName": "Severity",
+          "type": "Choice",
+          "choices": [
+            "Low",
+            "Medium",
+            "High",
+            "Critical"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Escalate To",
+          "internalName": "EscalateTo",
+          "type": "Text",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "AllowedWebSourcesRegister",
+      "title": "Allowed Web Sources Register",
+      "urlSegment": "Lists/AllowedWebSourcesRegister",
+      "description": "Tracks approved external web sources for scoped web grounding.",
+      "columns": [
+        {
+          "displayName": "Source Name",
+          "internalName": "SourceName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Source Url",
+          "internalName": "SourceUrl",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Purpose",
+          "internalName": "Purpose",
+          "type": "Note",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Review Date",
+          "internalName": "ReviewDate",
+          "type": "DateTime",
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "AgentCatalogRegister",
+      "title": "Agent Catalog and Title ID Register",
+      "urlSegment": "Lists/AgentCatalogRegister",
+      "description": "Tracks app IDs, declarative-agent IDs, and any published connected-agent IDs.",
+      "columns": [
+        {
+          "displayName": "Agent Key",
+          "internalName": "AgentKey",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Display Name",
+          "internalName": "DisplayName",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Teams App ID",
+          "internalName": "TeamsAppId",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Declarative Agent ID",
+          "internalName": "DeclarativeAgentId",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Published Title ID",
+          "internalName": "PublishedTitleId",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Deployment Status",
+          "internalName": "DeploymentStatus",
+          "type": "Choice",
+          "choices": [
+            "Built",
+            "Provisioned",
+            "Published",
+            "Installed",
+            "Retired"
+          ],
+          "addToDefaultView": true
+        }
+      ]
+    },
+    {
+      "key": "ContentStewardshipRegister",
+      "title": "Content Stewardship Register",
+      "urlSegment": "Lists/ContentStewardshipRegister",
+      "description": "Tracks owners and review cadence for legal Copilot knowledge sources.",
+      "columns": [
+        {
+          "displayName": "Content Area",
+          "internalName": "ContentArea",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Location",
+          "internalName": "Location",
+          "type": "Text",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Owner",
+          "internalName": "Owner",
+          "type": "User",
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Review Cadence",
+          "internalName": "ReviewCadence",
+          "type": "Choice",
+          "choices": [
+            "Weekly",
+            "Monthly",
+            "Quarterly",
+            "Semiannual",
+            "Annual"
+          ],
+          "addToDefaultView": true
+        },
+        {
+          "displayName": "Last Reviewed",
+          "internalName": "LastReviewed",
+          "type": "DateTime",
+          "addToDefaultView": true
+        }
+      ]
+    }
+  ],
+  "seedFiles": [
+    {
+      "libraryKey": "Playbooks",
+      "source": "content\\sharepoint-seed\\playbooks\\Contract Playbook Template.md",
+      "fileName": "Contract Playbook Template.md"
+    },
+    {
+      "libraryKey": "NdaStandards",
+      "source": "content\\sharepoint-seed\\nda\\NDA Standards Template.md",
+      "fileName": "NDA Standards Template.md"
+    },
+    {
+      "libraryKey": "ClauseLibrary",
+      "source": "content\\sharepoint-seed\\clauses\\Approved Clause Library Template.md",
+      "fileName": "Approved Clause Library Template.md"
+    },
+    {
+      "libraryKey": "ResponseTemplates",
+      "source": "content\\sharepoint-seed\\responses\\Response Template Catalog.md",
+      "fileName": "Response Template Catalog.md"
+    },
+    {
+      "libraryKey": "ComplianceLibrary",
+      "source": "content\\sharepoint-seed\\compliance\\Privacy and Compliance Source Register.md",
+      "fileName": "Privacy and Compliance Source Register.md"
+    },
+    {
+      "libraryKey": "Matters",
+      "source": "content\\sharepoint-seed\\matters\\Matter Summary Template.md",
+      "fileName": "Matter Summary Template.md"
+    },
+    {
+      "libraryKey": "DocumentationAndTestAssets",
+      "source": "content\\sharepoint-seed\\documentation\\Evaluation Corpus Template.md",
+      "fileName": "Evaluation Corpus Template.md"
+    },
+    {
+      "libraryKey": "DocumentationAndTestAssets",
+      "source": "content\\sharepoint-seed\\risk\\Risk Framework Template.md",
+      "fileName": "Risk Framework Template.md"
+    }
+  ]
+}

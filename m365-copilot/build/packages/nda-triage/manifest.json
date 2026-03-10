@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "3882fc3b-cf1b-4c06-b99d-3cadf0db7f19",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "NDA Triage",
+    "full": "NDA Triage Agent"
+  },
+  "description": {
+    "short": "Rapidly classifies NDAs for approval or escalation.",
+    "full": "Rapidly screens NDAs against your standards, classifies them as GREEN, YELLOW, or RED, and recommends routing and counterproposal actions."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "ndaTriageDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

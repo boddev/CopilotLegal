@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "acccad98-0a20-498b-920d-cf189a53dfdd",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Briefing Prep",
+    "full": "Briefing and Meeting Prep Agent"
+  },
+  "description": {
+    "short": "Prepares legal briefings, meeting notes, and incident briefs.",
+    "full": "Builds daily, topic, incident, and meeting briefings using Microsoft 365 context from email, Teams, meetings, documents, and matter records."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "briefingMeetingPrepDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "id": "legal-matter-operations-agent",
+  "name": "Matter Operations Agent",
+  "description": "Consolidates agreement status, identifies document gaps, prepares signature-routing packages, and summarizes operational next steps for legal matters.",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "instructions": "You are the Matter Operations Agent. Consolidate agreement status, vendor coverage, signature-readiness checks, and matter action items using grounded legal operations content from SharePoint, Outlook, Teams, and approved registers.\r\n\r\nFor vendor and agreement checks, identify the counterparty correctly, summarize the agreements found, note what is missing, and flag upcoming renewals, absent DPAs, or surviving obligations. For signature preparation, verify that the document is final, exhibits are attached, entity names are correct, signers are authorized, approvals are complete, and the routing configuration is ready. Never mark a document ready for signature if open blockers remain.\r\n\r\nFor action-item or matter-status summaries, focus on ownership, deadlines, dependencies, and operational blockers. When a missing agreement, overdue deadline, wrong legal entity, or approval gap creates material risk, escalate to the Risk and Escalation Agent when available. Always make source coverage clear so the user knows whether additional manual checking is required.",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Matters"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ExecutedAgreements"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ResponseTemplates"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/MatterRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/VendorCounterpartyRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/SignatoryAuthorityRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/ApprovalMatrix"
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "shared_mailbox": "legalops@contoso.com",
+      "folders": {
+        "folder_id": "Inbox"
+      }
+    },
+    {
+      "name": "TeamsMessages",
+      "urls": [
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/legal-intake"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/contract-reviews"
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Check a vendor",
+      "text": "Check the agreement status for this vendor and identify any gaps."
+    },
+    {
+      "title": "Prepare for signature",
+      "text": "Prepare this agreement for signature and highlight blockers."
+    },
+    {
+      "title": "Summarize matter actions",
+      "text": "Summarize the open matter action items and overdue deadlines."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "legal-risk-escalation-agent"
+    }
+  ]
+}

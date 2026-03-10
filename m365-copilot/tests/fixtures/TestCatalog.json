@@ -1,0 +1,474 @@
+{
+  "communicationMatrix": {
+    "legal-command-center": [
+      "contract-review",
+      "nda-triage",
+      "compliance-privacy",
+      "briefing-meeting-prep",
+      "response-drafting",
+      "matter-operations",
+      "risk-escalation"
+    ],
+    "contract-review": [
+      "risk-escalation"
+    ],
+    "nda-triage": [
+      "risk-escalation"
+    ],
+    "compliance-privacy": [
+      "risk-escalation"
+    ],
+    "briefing-meeting-prep": [
+      "risk-escalation"
+    ],
+    "response-drafting": [
+      "risk-escalation"
+    ],
+    "matter-operations": [
+      "risk-escalation"
+    ],
+    "risk-escalation": []
+  },
+  "routingSignals": {
+    "legal-command-center": {
+      "priority": 100,
+      "strongSignals": [
+        "\\bwhich agent\\b",
+        "\\bwho should handle\\b",
+        "\\broute this\\b",
+        "\\btriage this request\\b",
+        "\\bwhat legal tasks can\\b",
+        "\\bcapabilities\\b"
+      ],
+      "signals": [
+        "\\bfront door\\b",
+        "\\broute\\b",
+        "\\btriage\\b"
+      ],
+      "exclusions": []
+    },
+    "contract-review": {
+      "priority": 90,
+      "strongSignals": [
+        "\\breview this (vendor )?(contract|agreement|msa|sow)\\b",
+        "\\bredline\\b",
+        "\\bliability\\b",
+        "\\bindemnif",
+        "\\bclause\\b"
+      ],
+      "signals": [
+        "\\bgoverning law\\b",
+        "\\bterm and termination\\b",
+        "\\bplaybook\\b"
+      ],
+      "exclusions": [
+        "\\bnda\\b",
+        "\\bnon-disclosure\\b"
+      ]
+    },
+    "nda-triage": {
+      "priority": 95,
+      "strongSignals": [
+        "\\bnda\\b",
+        "\\bnon-disclosure\\b",
+        "\\bcarveouts\\b",
+        "\\bresiduals\\b",
+        "\\bmutual obligations\\b"
+      ],
+      "signals": [
+        "\\bunilateral\\b",
+        "\\bgreen\\b",
+        "\\byellow\\b",
+        "\\bred\\b"
+      ],
+      "exclusions": []
+    },
+    "compliance-privacy": {
+      "priority": 96,
+      "strongSignals": [
+        "\\bdpa\\b",
+        "\\bgdpr\\b",
+        "\\bccpa\\b",
+        "\\bdata subject request\\b",
+        "\\bprivacy\\b"
+      ],
+      "signals": [
+        "\\bcross-border\\b",
+        "\\bsub-processor\\b",
+        "\\bregulatory\\b"
+      ],
+      "exclusions": []
+    },
+    "briefing-meeting-prep": {
+      "priority": 85,
+      "strongSignals": [
+        "\\bdaily legal briefing\\b",
+        "\\bprepare .* meeting\\b",
+        "\\bincident brief\\b",
+        "\\bmeeting brief\\b"
+      ],
+      "signals": [
+        "\\bbrief\\b",
+        "\\bmeeting prep\\b",
+        "\\bparticipants\\b",
+        "\\btalking points\\b"
+      ],
+      "exclusions": []
+    },
+    "response-drafting": {
+      "priority": 88,
+      "strongSignals": [
+        "\\bdraft a response\\b",
+        "\\brespond to\\b",
+        "\\bdiscovery hold\\b",
+        "\\bsubpoena\\b",
+        "\\bdata subject request\\b"
+      ],
+      "signals": [
+        "\\btemplate\\b",
+        "\\breply\\b",
+        "\\bsubject line\\b",
+        "\\bescalation triggers\\b"
+      ],
+      "exclusions": []
+    },
+    "matter-operations": {
+      "priority": 87,
+      "strongSignals": [
+        "\\bvendor\\b",
+        "\\bagreement status\\b",
+        "\\bsignature\\b",
+        "\\bsigner\\b",
+        "\\brenewal\\b"
+      ],
+      "signals": [
+        "\\bmissing dpa\\b",
+        "\\bexecuted agreement\\b",
+        "\\bpre-signature\\b"
+      ],
+      "exclusions": []
+    },
+    "risk-escalation": {
+      "priority": 98,
+      "strongSignals": [
+        "\\brisk score\\b",
+        "\\brisk assessment\\b",
+        "\\boutside counsel\\b",
+        "\\bgovernment investigation\\b",
+        "\\bescalation path\\b"
+      ],
+      "signals": [
+        "\\bresidual risk\\b",
+        "\\bseverity\\b",
+        "\\blikelihood\\b"
+      ],
+      "exclusions": []
+    }
+  },
+  "sourceAuthority": {
+    "legal-command-center": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "People"
+      ],
+      "forbiddenCapabilities": [
+        "Email",
+        "TeamsMessages",
+        "Meetings",
+        "WebSearch",
+        "GraphConnectors"
+      ],
+      "requiredLibraries": [
+        "DocumentationAndTestAssets",
+        "Playbooks"
+      ],
+      "requiredLists": [
+        "AgentCatalogRegister",
+        "ContentStewardshipRegister"
+      ],
+      "requiredPhrases": [
+        "front door",
+        "route",
+        "grounded",
+        "qualified legal professionals"
+      ],
+      "requiredWorkers": [
+        "contract-review",
+        "nda-triage",
+        "compliance-privacy",
+        "briefing-meeting-prep",
+        "response-drafting",
+        "matter-operations",
+        "risk-escalation"
+      ]
+    },
+    "contract-review": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "TeamsMessages",
+        "Meetings",
+        "People",
+        "GraphConnectors"
+      ],
+      "forbiddenCapabilities": [
+        "WebSearch"
+      ],
+      "requiredLibraries": [
+        "Playbooks",
+        "ClauseLibrary",
+        "Precedents",
+        "ExecutedAgreements"
+      ],
+      "requiredLists": [
+        "ApprovalMatrix",
+        "EscalationTriggerRegister"
+      ],
+      "requiredPhrases": [
+        "clause by clause",
+        "redline",
+        "business impact",
+        "generic commercial standards"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "nda-triage": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "TeamsMessages",
+        "People"
+      ],
+      "forbiddenCapabilities": [
+        "Meetings",
+        "WebSearch",
+        "GraphConnectors"
+      ],
+      "requiredLibraries": [
+        "NdaStandards",
+        "Playbooks"
+      ],
+      "requiredLists": [
+        "ApprovalMatrix",
+        "EscalationTriggerRegister"
+      ],
+      "requiredPhrases": [
+        "green, yellow, or red",
+        "market-standard defaults",
+        "not actually an nda"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "compliance-privacy": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "TeamsMessages",
+        "Meetings",
+        "People",
+        "WebSearch",
+        "GraphConnectors"
+      ],
+      "forbiddenCapabilities": [],
+      "requiredLibraries": [
+        "ComplianceLibrary",
+        "ResponseTemplates",
+        "Playbooks"
+      ],
+      "requiredLists": [
+        "ApprovalMatrix",
+        "EscalationTriggerRegister",
+        "AllowedWebSourcesRegister"
+      ],
+      "requiredPhrases": [
+        "dpa",
+        "data subject requests",
+        "authoritative sources"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "briefing-meeting-prep": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "TeamsMessages",
+        "Meetings",
+        "People"
+      ],
+      "forbiddenCapabilities": [
+        "WebSearch",
+        "GraphConnectors"
+      ],
+      "requiredLibraries": [
+        "Matters",
+        "ExecutedAgreements",
+        "DocumentationAndTestAssets"
+      ],
+      "requiredLists": [
+        "MatterRegister",
+        "RiskRegister"
+      ],
+      "requiredPhrases": [
+        "daily briefs",
+        "meeting briefs",
+        "incident briefs",
+        "source material"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "response-drafting": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "People",
+        "WebSearch"
+      ],
+      "forbiddenCapabilities": [
+        "TeamsMessages",
+        "Meetings",
+        "GraphConnectors"
+      ],
+      "requiredLibraries": [
+        "ResponseTemplates",
+        "ComplianceLibrary",
+        "Playbooks"
+      ],
+      "requiredLists": [
+        "EscalationTriggerRegister",
+        "ApprovalMatrix"
+      ],
+      "requiredPhrases": [
+        "templated handling",
+        "reviewable draft",
+        "follow-up actions"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "matter-operations": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "Email",
+        "TeamsMessages",
+        "People",
+        "GraphConnectors"
+      ],
+      "forbiddenCapabilities": [
+        "Meetings",
+        "WebSearch"
+      ],
+      "requiredLibraries": [
+        "Matters",
+        "ExecutedAgreements",
+        "ResponseTemplates"
+      ],
+      "requiredLists": [
+        "MatterRegister",
+        "VendorCounterpartyRegister",
+        "SignatoryAuthorityRegister",
+        "ApprovalMatrix"
+      ],
+      "requiredPhrases": [
+        "agreement status",
+        "signature-readiness",
+        "wrong legal entity"
+      ],
+      "requiredWorkers": [
+        "risk-escalation"
+      ]
+    },
+    "risk-escalation": {
+      "requiredCapabilities": [
+        "OneDriveAndSharePoint",
+        "People"
+      ],
+      "forbiddenCapabilities": [
+        "Email",
+        "TeamsMessages",
+        "Meetings",
+        "WebSearch",
+        "GraphConnectors"
+      ],
+      "requiredLibraries": [
+        "Playbooks",
+        "Matters"
+      ],
+      "requiredLists": [
+        "RiskRegister",
+        "ApprovalMatrix",
+        "EscalationTriggerRegister"
+      ],
+      "requiredPhrases": [
+        "severity-by-likelihood",
+        "outside counsel",
+        "residual risk"
+      ],
+      "requiredWorkers": []
+    }
+  },
+  "routingCases": [
+    {
+      "id": "route-contract-review",
+      "prompt": "Review this MSA against our playbook and suggest redlines for liability and indemnity.",
+      "expectedAgent": "contract-review",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-nda-triage",
+      "prompt": "Screen this NDA because it is unilateral and missing standard carveouts.",
+      "expectedAgent": "nda-triage",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-compliance-privacy",
+      "prompt": "Review this DPA for GDPR, sub-processor obligations, and cross-border transfer issues.",
+      "expectedAgent": "compliance-privacy",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-briefing",
+      "prompt": "Prepare my daily legal briefing and a meeting brief for tomorrow's incident review.",
+      "expectedAgent": "briefing-meeting-prep",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-response-drafting",
+      "prompt": "Draft a response to this data subject request and check whether any escalation triggers apply.",
+      "expectedAgent": "response-drafting",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-matter-operations",
+      "prompt": "Check our vendor agreement status with Acme and tell me whether a DPA or signature package is missing.",
+      "expectedAgent": "matter-operations",
+      "expectedWorker": "risk-escalation"
+    },
+    {
+      "id": "route-risk-escalation",
+      "prompt": "Create a legal risk assessment and escalation path for this potential government investigation.",
+      "expectedAgent": "risk-escalation",
+      "expectedWorker": ""
+    },
+    {
+      "id": "route-command-center-contract",
+      "prompt": "Which agent should handle this new contract redline request?",
+      "expectedAgent": "legal-command-center",
+      "expectedDelegatedAgent": "contract-review"
+    },
+    {
+      "id": "route-command-center-operations",
+      "prompt": "Who should handle this signature readiness and vendor status question?",
+      "expectedAgent": "legal-command-center",
+      "expectedDelegatedAgent": "matter-operations"
+    }
+  ]
+}

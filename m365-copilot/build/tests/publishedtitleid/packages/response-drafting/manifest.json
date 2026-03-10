@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "88888888-8888-4888-8888-888888888888",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal Test",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Response Drafting Test",
+    "full": "Response Drafting Agent Test"
+  },
+  "description": {
+    "short": "Generates templated legal responses with escalation checks.",
+    "full": "Generates legal response drafts from approved templates, checks escalation triggers, and prepares follow-up tasks for regulated or sensitive communications."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "responseDraftingDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

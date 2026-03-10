@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "manifestVersion": "devPreview",
+  "id": "bb071247-cafc-418d-ae7d-db0acee3bf19",
+  "version": "1.0.0",
+  "developer": {
+    "name": "Contoso Legal",
+    "websiteUrl": "https://contoso.com/legal",
+    "privacyUrl": "https://contoso.com/privacy",
+    "termsOfUseUrl": "https://contoso.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Contract Review",
+    "full": "Contract Review Agent"
+  },
+  "description": {
+    "short": "Reviews contracts against the legal playbook.",
+    "full": "Analyzes contracts clause by clause against your legal playbook, flags deviations, proposes redlines, and highlights business and escalation impacts."
+  },
+  "accentColor": "#1F4E79",
+  "copilotExtensions": {
+    "declarativeCopilots": [
+      {
+        "id": "contractReviewDeclarativeAgent",
+        "file": "declarative-agent.json"
+      }
+    ]
+  },
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ]
+}

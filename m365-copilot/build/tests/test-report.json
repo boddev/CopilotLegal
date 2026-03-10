@@ -1,0 +1,1416 @@
+{
+  "generatedOn": "2026-03-06T12:39:04.7217378-06:00",
+  "retestCount": 2,
+  "variants": [
+    {
+      "variant": "manifestid",
+      "settingsPath": "C:\\Users\\bodonnell\\src\\CopilotLegal\\m365-copilot\\tests\\fixtures\\LegalCopilot.Settings.manifestid.psd1",
+      "cycles": [
+        {
+          "cycle": 1,
+          "results": [
+            {
+              "name": "packages.risk-escalation",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.contract-review",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.nda-triage",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.compliance-privacy",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.response-drafting",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.matter-operations",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.legal-command-center",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "communication.catalog.legal-command-center",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.legal-command-center",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.contract-review",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.contract-review",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.nda-triage",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.nda-triage",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.compliance-privacy",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.compliance-privacy",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.briefing-meeting-prep",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.response-drafting",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.response-drafting",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.matter-operations",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.matter-operations",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.risk-escalation",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.risk-escalation",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "authority.legal-command-center",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.contract-review",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.nda-triage",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.compliance-privacy",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.briefing-meeting-prep",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.response-drafting",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.matter-operations",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.risk-escalation",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "instructions.legal-command-center",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.contract-review",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.nda-triage",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.compliance-privacy",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.briefing-meeting-prep",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.response-drafting",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.matter-operations",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.risk-escalation",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "routing.route-contract-review",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'contract-review'."
+            },
+            {
+              "name": "routing.worker.route-contract-review",
+              "passed": true,
+              "details": "Agent 'contract-review' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-nda-triage",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'nda-triage'."
+            },
+            {
+              "name": "routing.worker.route-nda-triage",
+              "passed": true,
+              "details": "Agent 'nda-triage' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-compliance-privacy",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'compliance-privacy'."
+            },
+            {
+              "name": "routing.worker.route-compliance-privacy",
+              "passed": true,
+              "details": "Agent 'compliance-privacy' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-briefing",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'briefing-meeting-prep'."
+            },
+            {
+              "name": "routing.worker.route-briefing",
+              "passed": true,
+              "details": "Agent 'briefing-meeting-prep' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-response-drafting",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'response-drafting'."
+            },
+            {
+              "name": "routing.worker.route-response-drafting",
+              "passed": true,
+              "details": "Agent 'response-drafting' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-matter-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'matter-operations'."
+            },
+            {
+              "name": "routing.worker.route-matter-operations",
+              "passed": true,
+              "details": "Agent 'matter-operations' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-risk-escalation",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-command-center-contract",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-contract",
+              "passed": true,
+              "details": "Command Center can delegate to 'contract-review'."
+            },
+            {
+              "name": "routing.route-command-center-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-operations",
+              "passed": true,
+              "details": "Command Center can delegate to 'matter-operations'."
+            },
+            {
+              "name": "smoke.uninstall.manifestid.cycle1",
+              "passed": true,
+              "details": "Uninstall smoke test completed without remote operations."
+            }
+          ],
+          "manifestHashes": {
+            "risk-escalation": {
+              "appManifest": "27E91620B038597E5CB45CF118982463B8E1EF998547AE9F53803BE6C17A9CBC",
+              "declarativeManifest": "06100615D5846C78C1AD05C3E67A5D75F9050A2D7602D92673EA8F32E32026D5"
+            },
+            "contract-review": {
+              "appManifest": "36B9866D0B1F12C75955F4B85B27BD8203B9E4F47F7C7A2F880CA98D4E9E4D18",
+              "declarativeManifest": "69FBB5D2AD85EA025DA79F3A211CB57BCD00448BEF083F4B39FD0982DB8EA28B"
+            },
+            "nda-triage": {
+              "appManifest": "605BCBE8BCF3F96E5235366B3512773499F5F092D6ACA210649B8C9BC540E3B2",
+              "declarativeManifest": "BDDD01BC980FB734A94422FF30D6EF302C12E35888408D0E583D13613CE201FE"
+            },
+            "compliance-privacy": {
+              "appManifest": "BA9DEEE1FC0A5300BCB762893189FF9DBE90CFB25A9DBCB45BF3FC21F0B1F9B0",
+              "declarativeManifest": "F5FCFA63D31E9A1F0850EC0D4F7EBDBD1172A5DDAB5B0BB1C0EC52B8ADFA13B8"
+            },
+            "briefing-meeting-prep": {
+              "appManifest": "CCE398E1874B580ABA7135DFF840CAB98D1DE795A25392B49C55AE92BB03763E",
+              "declarativeManifest": "E0B74BD712845A91ED4345096743494B4C95C094CDA28CF89A2A76F874201607"
+            },
+            "response-drafting": {
+              "appManifest": "525FBCB675A7806835F7516F3A3EA1C3E09B0F91F9AD5CC5B9F0185264041261",
+              "declarativeManifest": "D37C120BF608D2C8EA0A70C0664A54B4A2E046B6C1CE66DF52826AAB76C27002"
+            },
+            "matter-operations": {
+              "appManifest": "190993E566C97AF1EB97A6A04D94F2B368B294268F291310DD88EA3EDD197656",
+              "declarativeManifest": "AA764635CACED2DE4F036DA17A852A48611B19A856343531E0A28407D59A81BD"
+            },
+            "legal-command-center": {
+              "appManifest": "B1DF8B03BDE5D2FB649E8C2F9F6F6F2F48D5AC4C9601E9A8B30E4217ECBD442F",
+              "declarativeManifest": "0C68D8687C1B2383852FC75B59AC053258F602606CEA7E4020F953F0DECDB3F5"
+            }
+          }
+        },
+        {
+          "cycle": 2,
+          "results": [
+            {
+              "name": "packages.risk-escalation",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.contract-review",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.nda-triage",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.compliance-privacy",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.response-drafting",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.matter-operations",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.legal-command-center",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "communication.catalog.legal-command-center",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.legal-command-center",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.contract-review",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.contract-review",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.nda-triage",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.nda-triage",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.compliance-privacy",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.compliance-privacy",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.briefing-meeting-prep",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.response-drafting",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.response-drafting",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.matter-operations",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.matter-operations",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.risk-escalation",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.risk-escalation",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "authority.legal-command-center",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.contract-review",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.nda-triage",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.compliance-privacy",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.briefing-meeting-prep",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.response-drafting",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.matter-operations",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.risk-escalation",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "instructions.legal-command-center",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.contract-review",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.nda-triage",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.compliance-privacy",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.briefing-meeting-prep",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.response-drafting",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.matter-operations",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.risk-escalation",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "routing.route-contract-review",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'contract-review'."
+            },
+            {
+              "name": "routing.worker.route-contract-review",
+              "passed": true,
+              "details": "Agent 'contract-review' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-nda-triage",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'nda-triage'."
+            },
+            {
+              "name": "routing.worker.route-nda-triage",
+              "passed": true,
+              "details": "Agent 'nda-triage' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-compliance-privacy",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'compliance-privacy'."
+            },
+            {
+              "name": "routing.worker.route-compliance-privacy",
+              "passed": true,
+              "details": "Agent 'compliance-privacy' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-briefing",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'briefing-meeting-prep'."
+            },
+            {
+              "name": "routing.worker.route-briefing",
+              "passed": true,
+              "details": "Agent 'briefing-meeting-prep' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-response-drafting",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'response-drafting'."
+            },
+            {
+              "name": "routing.worker.route-response-drafting",
+              "passed": true,
+              "details": "Agent 'response-drafting' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-matter-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'matter-operations'."
+            },
+            {
+              "name": "routing.worker.route-matter-operations",
+              "passed": true,
+              "details": "Agent 'matter-operations' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-risk-escalation",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-command-center-contract",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-contract",
+              "passed": true,
+              "details": "Command Center can delegate to 'contract-review'."
+            },
+            {
+              "name": "routing.route-command-center-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-operations",
+              "passed": true,
+              "details": "Command Center can delegate to 'matter-operations'."
+            },
+            {
+              "name": "smoke.uninstall.manifestid.cycle2",
+              "passed": true,
+              "details": "Uninstall smoke test completed without remote operations."
+            },
+            {
+              "name": "determinism.manifestid.nda-triage",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.matter-operations",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.response-drafting",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.risk-escalation",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.briefing-meeting-prep",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.compliance-privacy",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.legal-command-center",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.manifestid.contract-review",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            }
+          ],
+          "manifestHashes": {
+            "risk-escalation": {
+              "appManifest": "27E91620B038597E5CB45CF118982463B8E1EF998547AE9F53803BE6C17A9CBC",
+              "declarativeManifest": "06100615D5846C78C1AD05C3E67A5D75F9050A2D7602D92673EA8F32E32026D5"
+            },
+            "contract-review": {
+              "appManifest": "36B9866D0B1F12C75955F4B85B27BD8203B9E4F47F7C7A2F880CA98D4E9E4D18",
+              "declarativeManifest": "69FBB5D2AD85EA025DA79F3A211CB57BCD00448BEF083F4B39FD0982DB8EA28B"
+            },
+            "nda-triage": {
+              "appManifest": "605BCBE8BCF3F96E5235366B3512773499F5F092D6ACA210649B8C9BC540E3B2",
+              "declarativeManifest": "BDDD01BC980FB734A94422FF30D6EF302C12E35888408D0E583D13613CE201FE"
+            },
+            "compliance-privacy": {
+              "appManifest": "BA9DEEE1FC0A5300BCB762893189FF9DBE90CFB25A9DBCB45BF3FC21F0B1F9B0",
+              "declarativeManifest": "F5FCFA63D31E9A1F0850EC0D4F7EBDBD1172A5DDAB5B0BB1C0EC52B8ADFA13B8"
+            },
+            "briefing-meeting-prep": {
+              "appManifest": "CCE398E1874B580ABA7135DFF840CAB98D1DE795A25392B49C55AE92BB03763E",
+              "declarativeManifest": "E0B74BD712845A91ED4345096743494B4C95C094CDA28CF89A2A76F874201607"
+            },
+            "response-drafting": {
+              "appManifest": "525FBCB675A7806835F7516F3A3EA1C3E09B0F91F9AD5CC5B9F0185264041261",
+              "declarativeManifest": "D37C120BF608D2C8EA0A70C0664A54B4A2E046B6C1CE66DF52826AAB76C27002"
+            },
+            "matter-operations": {
+              "appManifest": "190993E566C97AF1EB97A6A04D94F2B368B294268F291310DD88EA3EDD197656",
+              "declarativeManifest": "AA764635CACED2DE4F036DA17A852A48611B19A856343531E0A28407D59A81BD"
+            },
+            "legal-command-center": {
+              "appManifest": "B1DF8B03BDE5D2FB649E8C2F9F6F6F2F48D5AC4C9601E9A8B30E4217ECBD442F",
+              "declarativeManifest": "0C68D8687C1B2383852FC75B59AC053258F602606CEA7E4020F953F0DECDB3F5"
+            }
+          }
+        }
+      ],
+      "failedCount": 0
+    },
+    {
+      "variant": "publishedtitleid",
+      "settingsPath": "C:\\Users\\bodonnell\\src\\CopilotLegal\\m365-copilot\\tests\\fixtures\\LegalCopilot.Settings.publishedtitleid.psd1",
+      "cycles": [
+        {
+          "cycle": 1,
+          "results": [
+            {
+              "name": "packages.risk-escalation",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.contract-review",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.nda-triage",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.compliance-privacy",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.response-drafting",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.matter-operations",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.legal-command-center",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "communication.catalog.legal-command-center",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.legal-command-center",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.contract-review",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.contract-review",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.nda-triage",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.nda-triage",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.compliance-privacy",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.compliance-privacy",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.briefing-meeting-prep",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.response-drafting",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.response-drafting",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.matter-operations",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.matter-operations",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.risk-escalation",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.risk-escalation",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "authority.legal-command-center",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.contract-review",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.nda-triage",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.compliance-privacy",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.briefing-meeting-prep",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.response-drafting",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.matter-operations",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.risk-escalation",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "instructions.legal-command-center",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.contract-review",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.nda-triage",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.compliance-privacy",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.briefing-meeting-prep",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.response-drafting",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.matter-operations",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.risk-escalation",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "routing.route-contract-review",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'contract-review'."
+            },
+            {
+              "name": "routing.worker.route-contract-review",
+              "passed": true,
+              "details": "Agent 'contract-review' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-nda-triage",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'nda-triage'."
+            },
+            {
+              "name": "routing.worker.route-nda-triage",
+              "passed": true,
+              "details": "Agent 'nda-triage' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-compliance-privacy",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'compliance-privacy'."
+            },
+            {
+              "name": "routing.worker.route-compliance-privacy",
+              "passed": true,
+              "details": "Agent 'compliance-privacy' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-briefing",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'briefing-meeting-prep'."
+            },
+            {
+              "name": "routing.worker.route-briefing",
+              "passed": true,
+              "details": "Agent 'briefing-meeting-prep' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-response-drafting",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'response-drafting'."
+            },
+            {
+              "name": "routing.worker.route-response-drafting",
+              "passed": true,
+              "details": "Agent 'response-drafting' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-matter-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'matter-operations'."
+            },
+            {
+              "name": "routing.worker.route-matter-operations",
+              "passed": true,
+              "details": "Agent 'matter-operations' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-risk-escalation",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-command-center-contract",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-contract",
+              "passed": true,
+              "details": "Command Center can delegate to 'contract-review'."
+            },
+            {
+              "name": "routing.route-command-center-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-operations",
+              "passed": true,
+              "details": "Command Center can delegate to 'matter-operations'."
+            },
+            {
+              "name": "smoke.uninstall.publishedtitleid.cycle1",
+              "passed": true,
+              "details": "Uninstall smoke test completed without remote operations."
+            }
+          ],
+          "manifestHashes": {
+            "risk-escalation": {
+              "appManifest": "27E91620B038597E5CB45CF118982463B8E1EF998547AE9F53803BE6C17A9CBC",
+              "declarativeManifest": "06100615D5846C78C1AD05C3E67A5D75F9050A2D7602D92673EA8F32E32026D5"
+            },
+            "contract-review": {
+              "appManifest": "36B9866D0B1F12C75955F4B85B27BD8203B9E4F47F7C7A2F880CA98D4E9E4D18",
+              "declarativeManifest": "50A3BF79553E1978EF91D186737431451B43F32822CCB758571044EA038494AF"
+            },
+            "nda-triage": {
+              "appManifest": "605BCBE8BCF3F96E5235366B3512773499F5F092D6ACA210649B8C9BC540E3B2",
+              "declarativeManifest": "9FE90C3A2EDEAA64320BDB752E41E0437535C8D268780B9A1221D4D8F0960962"
+            },
+            "compliance-privacy": {
+              "appManifest": "BA9DEEE1FC0A5300BCB762893189FF9DBE90CFB25A9DBCB45BF3FC21F0B1F9B0",
+              "declarativeManifest": "D2EB296D984C0DF6856A05D8030773CB4128F7A9DB96525013469591C3824E69"
+            },
+            "briefing-meeting-prep": {
+              "appManifest": "CCE398E1874B580ABA7135DFF840CAB98D1DE795A25392B49C55AE92BB03763E",
+              "declarativeManifest": "F9D21A4E971C974C8CA1784F0C751C6DA2368C886E17B75500124EA73D6570DF"
+            },
+            "response-drafting": {
+              "appManifest": "525FBCB675A7806835F7516F3A3EA1C3E09B0F91F9AD5CC5B9F0185264041261",
+              "declarativeManifest": "47F5AEB706ACEECF288E566CC18DBA52C60E47D195DC0DDF94FC12895FAEBEDB"
+            },
+            "matter-operations": {
+              "appManifest": "190993E566C97AF1EB97A6A04D94F2B368B294268F291310DD88EA3EDD197656",
+              "declarativeManifest": "44708DA48195AFD288A7EDED6BAB4523B4AD837A94F6B8361FC915BC32601499"
+            },
+            "legal-command-center": {
+              "appManifest": "B1DF8B03BDE5D2FB649E8C2F9F6F6F2F48D5AC4C9601E9A8B30E4217ECBD442F",
+              "declarativeManifest": "98B079BCC94E74F0476B42D5979FFDC25B39B47E7A633DD7F1F4A7F11B4442A8"
+            }
+          }
+        },
+        {
+          "cycle": 2,
+          "results": [
+            {
+              "name": "packages.risk-escalation",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.contract-review",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.nda-triage",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.compliance-privacy",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.response-drafting",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.matter-operations",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "packages.legal-command-center",
+              "passed": true,
+              "details": "Generated package validation succeeded."
+            },
+            {
+              "name": "communication.catalog.legal-command-center",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.legal-command-center",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.contract-review",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.contract-review",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.nda-triage",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.nda-triage",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.compliance-privacy",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.compliance-privacy",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.briefing-meeting-prep",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.briefing-meeting-prep",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.response-drafting",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.response-drafting",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.matter-operations",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.matter-operations",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "communication.catalog.risk-escalation",
+              "passed": true,
+              "details": "Agent catalog worker keys match the expected communication matrix."
+            },
+            {
+              "name": "communication.manifest.risk-escalation",
+              "passed": true,
+              "details": "Generated manifest worker agent ids match the expected communication matrix."
+            },
+            {
+              "name": "authority.legal-command-center",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.contract-review",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.nda-triage",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.compliance-privacy",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.briefing-meeting-prep",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.response-drafting",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.matter-operations",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "authority.risk-escalation",
+              "passed": true,
+              "details": "Required capabilities, source scopes, and worker relationships are present."
+            },
+            {
+              "name": "instructions.legal-command-center",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.contract-review",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.nda-triage",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.compliance-privacy",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.briefing-meeting-prep",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.response-drafting",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.matter-operations",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "instructions.risk-escalation",
+              "passed": true,
+              "details": "Instruction contract phrases are present."
+            },
+            {
+              "name": "routing.route-contract-review",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'contract-review'."
+            },
+            {
+              "name": "routing.worker.route-contract-review",
+              "passed": true,
+              "details": "Agent 'contract-review' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-nda-triage",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'nda-triage'."
+            },
+            {
+              "name": "routing.worker.route-nda-triage",
+              "passed": true,
+              "details": "Agent 'nda-triage' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-compliance-privacy",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'compliance-privacy'."
+            },
+            {
+              "name": "routing.worker.route-compliance-privacy",
+              "passed": true,
+              "details": "Agent 'compliance-privacy' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-briefing",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'briefing-meeting-prep'."
+            },
+            {
+              "name": "routing.worker.route-briefing",
+              "passed": true,
+              "details": "Agent 'briefing-meeting-prep' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-response-drafting",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'response-drafting'."
+            },
+            {
+              "name": "routing.worker.route-response-drafting",
+              "passed": true,
+              "details": "Agent 'response-drafting' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-matter-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'matter-operations'."
+            },
+            {
+              "name": "routing.worker.route-matter-operations",
+              "passed": true,
+              "details": "Agent 'matter-operations' can call worker 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-risk-escalation",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'risk-escalation'."
+            },
+            {
+              "name": "routing.route-command-center-contract",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-contract",
+              "passed": true,
+              "details": "Command Center can delegate to 'contract-review'."
+            },
+            {
+              "name": "routing.route-command-center-operations",
+              "passed": true,
+              "details": "Prompt routed to the expected agent 'legal-command-center'."
+            },
+            {
+              "name": "routing.delegate.route-command-center-operations",
+              "passed": true,
+              "details": "Command Center can delegate to 'matter-operations'."
+            },
+            {
+              "name": "smoke.uninstall.publishedtitleid.cycle2",
+              "passed": true,
+              "details": "Uninstall smoke test completed without remote operations."
+            },
+            {
+              "name": "determinism.publishedtitleid.nda-triage",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.matter-operations",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.response-drafting",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.risk-escalation",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.briefing-meeting-prep",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.compliance-privacy",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.legal-command-center",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            },
+            {
+              "name": "determinism.publishedtitleid.contract-review",
+              "passed": true,
+              "details": "Manifest hashes are stable across retest cycles."
+            }
+          ],
+          "manifestHashes": {
+            "risk-escalation": {
+              "appManifest": "27E91620B038597E5CB45CF118982463B8E1EF998547AE9F53803BE6C17A9CBC",
+              "declarativeManifest": "06100615D5846C78C1AD05C3E67A5D75F9050A2D7602D92673EA8F32E32026D5"
+            },
+            "contract-review": {
+              "appManifest": "36B9866D0B1F12C75955F4B85B27BD8203B9E4F47F7C7A2F880CA98D4E9E4D18",
+              "declarativeManifest": "50A3BF79553E1978EF91D186737431451B43F32822CCB758571044EA038494AF"
+            },
+            "nda-triage": {
+              "appManifest": "605BCBE8BCF3F96E5235366B3512773499F5F092D6ACA210649B8C9BC540E3B2",
+              "declarativeManifest": "9FE90C3A2EDEAA64320BDB752E41E0437535C8D268780B9A1221D4D8F0960962"
+            },
+            "compliance-privacy": {
+              "appManifest": "BA9DEEE1FC0A5300BCB762893189FF9DBE90CFB25A9DBCB45BF3FC21F0B1F9B0",
+              "declarativeManifest": "D2EB296D984C0DF6856A05D8030773CB4128F7A9DB96525013469591C3824E69"
+            },
+            "briefing-meeting-prep": {
+              "appManifest": "CCE398E1874B580ABA7135DFF840CAB98D1DE795A25392B49C55AE92BB03763E",
+              "declarativeManifest": "F9D21A4E971C974C8CA1784F0C751C6DA2368C886E17B75500124EA73D6570DF"
+            },
+            "response-drafting": {
+              "appManifest": "525FBCB675A7806835F7516F3A3EA1C3E09B0F91F9AD5CC5B9F0185264041261",
+              "declarativeManifest": "47F5AEB706ACEECF288E566CC18DBA52C60E47D195DC0DDF94FC12895FAEBEDB"
+            },
+            "matter-operations": {
+              "appManifest": "190993E566C97AF1EB97A6A04D94F2B368B294268F291310DD88EA3EDD197656",
+              "declarativeManifest": "44708DA48195AFD288A7EDED6BAB4523B4AD837A94F6B8361FC915BC32601499"
+            },
+            "legal-command-center": {
+              "appManifest": "B1DF8B03BDE5D2FB649E8C2F9F6F6F2F48D5AC4C9601E9A8B30E4217ECBD442F",
+              "declarativeManifest": "98B079BCC94E74F0476B42D5979FFDC25B39B47E7A633DD7F1F4A7F11B4442A8"
+            }
+          }
+        }
+      ],
+      "failedCount": 0
+    }
+  ]
+}

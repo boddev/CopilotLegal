@@ -1,0 +1,169 @@
+{
+  "connectedAgentReferenceMode": "ManifestId",
+  "packages": [
+    {
+      "agentKey": "risk-escalation",
+      "displayName": "Risk and Escalation Agent",
+      "appId": "0fbd8523-35ec-4969-84d8-fe21de0e5d4a",
+      "declarativeAgentId": "legal-risk-escalation-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\risk-escalation",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\risk-escalation.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\risk-escalation\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\risk-escalation\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "contract-review",
+      "displayName": "Contract Review Agent",
+      "appId": "bb071247-cafc-418d-ae7d-db0acee3bf19",
+      "declarativeAgentId": "legal-contract-review-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\contract-review",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\contract-review.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\contract-review\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\contract-review\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "nda-triage",
+      "displayName": "NDA Triage Agent",
+      "appId": "3882fc3b-cf1b-4c06-b99d-3cadf0db7f19",
+      "declarativeAgentId": "legal-nda-triage-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\nda-triage",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\nda-triage.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\nda-triage\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\nda-triage\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "compliance-privacy",
+      "displayName": "Compliance and Privacy Agent",
+      "appId": "864d6674-6a17-4a0b-a1db-1709c192630e",
+      "declarativeAgentId": "legal-compliance-privacy-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\compliance-privacy",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\compliance-privacy.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\compliance-privacy\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\compliance-privacy\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "briefing-meeting-prep",
+      "displayName": "Briefing and Meeting Prep Agent",
+      "appId": "acccad98-0a20-498b-920d-cf189a53dfdd",
+      "declarativeAgentId": "legal-briefing-meeting-prep-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\briefing-meeting-prep",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\briefing-meeting-prep.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\briefing-meeting-prep\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\briefing-meeting-prep\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "response-drafting",
+      "displayName": "Response Drafting Agent",
+      "appId": "223c7112-e63e-4e0c-82b0-0e0b7cc251b4",
+      "declarativeAgentId": "legal-response-drafting-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\response-drafting",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\response-drafting.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\response-drafting\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\response-drafting\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "matter-operations",
+      "displayName": "Matter Operations Agent",
+      "appId": "d1f9b91c-acde-4a69-9ee9-644150c2d6f5",
+      "declarativeAgentId": "legal-matter-operations-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\matter-operations",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\matter-operations.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\matter-operations\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\matter-operations\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    },
+    {
+      "agentKey": "legal-command-center",
+      "displayName": "Legal Command Center Agent",
+      "appId": "0b87ace1-ea41-4165-af3a-b5a9812c5bed",
+      "declarativeAgentId": "legal-command-center-agent",
+      "publishedTitleId": "",
+      "packageFolder": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\legal-command-center",
+      "zipPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\legal-command-center.zip",
+      "manifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\legal-command-center\\manifest.json",
+      "declarativeManifestPath": "C:\\Users\\bodonnell\\src\\CopilotAgentSolutions\\CopilotLegal\\m365-copilot\\build\\packages\\legal-command-center\\declarative-agent.json",
+      "catalogAppId": "",
+      "publishStatus": "Built",
+      "installTargets": {
+        "users": null,
+        "teams": null,
+        "chats": null
+      },
+      "warnings": []
+    }
+  ],
+  "appIds": {
+    "risk-escalation": "0fbd8523-35ec-4969-84d8-fe21de0e5d4a",
+    "contract-review": "bb071247-cafc-418d-ae7d-db0acee3bf19",
+    "nda-triage": "3882fc3b-cf1b-4c06-b99d-3cadf0db7f19",
+    "compliance-privacy": "864d6674-6a17-4a0b-a1db-1709c192630e",
+    "briefing-meeting-prep": "acccad98-0a20-498b-920d-cf189a53dfdd",
+    "response-drafting": "223c7112-e63e-4e0c-82b0-0e0b7cc251b4",
+    "matter-operations": "d1f9b91c-acde-4a69-9ee9-644150c2d6f5",
+    "legal-command-center": "0b87ace1-ea41-4165-af3a-b5a9812c5bed"
+  },
+  "siteUrl": "https://contoso.sharepoint.com/sites/legal-copilot-hub",
+  "generatedOn": "2026-03-09T22:56:29.4557481-05:00"
+}

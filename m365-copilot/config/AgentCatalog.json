@@ -1,0 +1,419 @@
+{
+  "solutionKey": "legal-copilot",
+  "universalDisclaimer": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions.",
+  "agents": [
+    {
+      "key": "risk-escalation",
+      "settingsRef": "RiskEscalation",
+      "shortName": "Risk Escalation",
+      "fullName": "Risk and Escalation Agent",
+      "manifestReferenceId": "riskEscalationDeclarativeAgent",
+      "descriptionShort": "Scores legal risk and recommends escalation paths.",
+      "descriptionFull": "Scores legal risk using a severity by likelihood framework, produces risk memos, and recommends escalation, mitigation, and monitoring actions for legal teams.",
+      "instructionsFile": "content\\instructions\\risk-escalation.txt",
+      "conversationStarters": [
+        {
+          "title": "Score legal risk",
+          "text": "Score the legal risk in this matter and recommend the escalation path."
+        },
+        {
+          "title": "Draft a risk memo",
+          "text": "Create a privileged risk assessment memo for this issue."
+        },
+        {
+          "title": "Review mitigation options",
+          "text": "What mitigation options should we consider for this legal risk?"
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "Playbooks",
+          "Matters"
+        ],
+        "sharePointLists": [
+          "RiskRegister",
+          "ApprovalMatrix",
+          "EscalationTriggerRegister"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": false
+      },
+      "workerAgentKeys": []
+    },
+    {
+      "key": "contract-review",
+      "settingsRef": "ContractReview",
+      "shortName": "Contract Review",
+      "fullName": "Contract Review Agent",
+      "manifestReferenceId": "contractReviewDeclarativeAgent",
+      "descriptionShort": "Reviews contracts against the legal playbook.",
+      "descriptionFull": "Analyzes contracts clause by clause against your legal playbook, flags deviations, proposes redlines, and highlights business and escalation impacts.",
+      "instructionsFile": "content\\instructions\\contract-review.txt",
+      "conversationStarters": [
+        {
+          "title": "Review a vendor contract",
+          "text": "Review this vendor contract against our playbook and flag the biggest issues."
+        },
+        {
+          "title": "Generate redlines",
+          "text": "Suggest exact redline language for the YELLOW and RED contract issues."
+        },
+        {
+          "title": "Plan negotiation strategy",
+          "text": "Summarize the negotiation strategy for this agreement and identify fallback positions."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "Playbooks",
+          "ClauseLibrary",
+          "Precedents",
+          "ExecutedAgreements"
+        ],
+        "sharePointLists": [
+          "ApprovalMatrix",
+          "EscalationTriggerRegister"
+        ],
+        "emailProfileKey": "Contracts",
+        "teamsChannelKeys": [
+          "ContractReviews",
+          "LegalIntake"
+        ],
+        "meetingKeys": [
+          "ContractReviewBoard"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": true,
+        "graphConnectorKeys": [
+          "AgreementRepository"
+        ]
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "nda-triage",
+      "settingsRef": "NdaTriage",
+      "shortName": "NDA Triage",
+      "fullName": "NDA Triage Agent",
+      "manifestReferenceId": "ndaTriageDeclarativeAgent",
+      "descriptionShort": "Rapidly classifies NDAs for approval or escalation.",
+      "descriptionFull": "Rapidly screens NDAs against your standards, classifies them as GREEN, YELLOW, or RED, and recommends routing and counterproposal actions.",
+      "instructionsFile": "content\\instructions\\nda-triage.txt",
+      "conversationStarters": [
+        {
+          "title": "Triage an NDA",
+          "text": "Screen this NDA and classify it as GREEN, YELLOW, or RED."
+        },
+        {
+          "title": "Explain NDA issues",
+          "text": "What specific NDA issues require counsel review here?"
+        },
+        {
+          "title": "Prepare counterproposal",
+          "text": "Suggest fixes for the RED issues in this NDA."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "NdaStandards",
+          "Playbooks"
+        ],
+        "sharePointLists": [
+          "ApprovalMatrix",
+          "EscalationTriggerRegister"
+        ],
+        "emailProfileKey": "Contracts",
+        "teamsChannelKeys": [
+          "LegalIntake",
+          "ContractReviews"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": false
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "compliance-privacy",
+      "settingsRef": "CompliancePrivacy",
+      "shortName": "Compliance Privacy",
+      "fullName": "Compliance and Privacy Agent",
+      "manifestReferenceId": "compliancePrivacyDeclarativeAgent",
+      "descriptionShort": "Handles privacy, DPA, and compliance workflow analysis.",
+      "descriptionFull": "Supports privacy and compliance teams with DPA review, data subject requests, regulatory checks, and escalation guidance grounded in approved policy sources.",
+      "instructionsFile": "content\\instructions\\compliance-privacy.txt",
+      "conversationStarters": [
+        {
+          "title": "Review a DPA",
+          "text": "Review this DPA against our privacy requirements and flag the biggest risks."
+        },
+        {
+          "title": "Assess a DSR",
+          "text": "Help classify this data subject request and identify the response deadline."
+        },
+        {
+          "title": "Check privacy compliance",
+          "text": "Assess whether this new data processing activity needs more privacy review."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "ComplianceLibrary",
+          "ResponseTemplates",
+          "Playbooks"
+        ],
+        "sharePointLists": [
+          "ApprovalMatrix",
+          "EscalationTriggerRegister",
+          "AllowedWebSourcesRegister"
+        ],
+        "emailProfileKey": "Privacy",
+        "teamsChannelKeys": [
+          "PrivacyCompliance",
+          "IncidentResponse"
+        ],
+        "meetingKeys": [
+          "PrivacyReviewForum",
+          "IncidentBridge"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": true,
+        "webSourceKeys": [
+          "ICO",
+          "EDPB",
+          "FTC",
+          "CNIL"
+        ],
+        "graphConnectorKeys": [
+          "RegulatoryRepository"
+        ]
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "briefing-meeting-prep",
+      "settingsRef": "BriefingMeetingPrep",
+      "shortName": "Briefing Prep",
+      "fullName": "Briefing and Meeting Prep Agent",
+      "manifestReferenceId": "briefingMeetingPrepDeclarativeAgent",
+      "descriptionShort": "Prepares legal briefings, meeting notes, and incident briefs.",
+      "descriptionFull": "Builds daily, topic, incident, and meeting briefings using Microsoft 365 context from email, Teams, meetings, documents, and matter records.",
+      "instructionsFile": "content\\instructions\\briefing-meeting-prep.txt",
+      "conversationStarters": [
+        {
+          "title": "Create a daily brief",
+          "text": "Prepare my daily legal briefing for today."
+        },
+        {
+          "title": "Prepare a meeting brief",
+          "text": "Create a briefing for my upcoming contract review meeting."
+        },
+        {
+          "title": "Summarize an incident",
+          "text": "Create an incident brief for this developing legal issue."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "Matters",
+          "ExecutedAgreements",
+          "DocumentationAndTestAssets"
+        ],
+        "sharePointLists": [
+          "MatterRegister",
+          "RiskRegister"
+        ],
+        "emailProfileKey": "Legal",
+        "teamsChannelKeys": [
+          "LegalIntake",
+          "ContractReviews",
+          "PrivacyCompliance",
+          "IncidentResponse",
+          "LegalLeadership"
+        ],
+        "meetingKeys": [
+          "LegalWeeklyTriage",
+          "ContractReviewBoard",
+          "PrivacyReviewForum",
+          "IncidentBridge",
+          "LeadershipReview"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": true
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "response-drafting",
+      "settingsRef": "ResponseDrafting",
+      "shortName": "Response Drafting",
+      "fullName": "Response Drafting Agent",
+      "manifestReferenceId": "responseDraftingDeclarativeAgent",
+      "descriptionShort": "Generates templated legal responses with escalation checks.",
+      "descriptionFull": "Generates legal response drafts from approved templates, checks escalation triggers, and prepares follow-up tasks for regulated or sensitive communications.",
+      "instructionsFile": "content\\instructions\\response-drafting.txt",
+      "conversationStarters": [
+        {
+          "title": "Draft a DSR response",
+          "text": "Draft a response to this data subject request and identify any escalation triggers."
+        },
+        {
+          "title": "Create an NDA reply",
+          "text": "Draft an NDA response using our standard templates."
+        },
+        {
+          "title": "Prepare counsel-review draft",
+          "text": "Create a draft response for counsel review because this situation looks sensitive."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "ResponseTemplates",
+          "ComplianceLibrary",
+          "Playbooks"
+        ],
+        "sharePointLists": [
+          "EscalationTriggerRegister",
+          "ApprovalMatrix"
+        ],
+        "emailProfileKey": "Legal",
+        "enablePeople": true,
+        "includeRelatedPeopleContent": false,
+        "webSourceKeys": [
+          "ICO",
+          "FTC"
+        ]
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "matter-operations",
+      "settingsRef": "MatterOperations",
+      "shortName": "Matter Operations",
+      "fullName": "Matter Operations Agent",
+      "manifestReferenceId": "matterOperationsDeclarativeAgent",
+      "descriptionShort": "Tracks vendor agreements, signatures, and matter status.",
+      "descriptionFull": "Consolidates agreement status, identifies document gaps, prepares signature-routing packages, and summarizes operational next steps for legal matters.",
+      "instructionsFile": "content\\instructions\\matter-operations.txt",
+      "conversationStarters": [
+        {
+          "title": "Check a vendor",
+          "text": "Check the agreement status for this vendor and identify any gaps."
+        },
+        {
+          "title": "Prepare for signature",
+          "text": "Prepare this agreement for signature and highlight blockers."
+        },
+        {
+          "title": "Summarize matter actions",
+          "text": "Summarize the open matter action items and overdue deadlines."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "Matters",
+          "ExecutedAgreements",
+          "ResponseTemplates"
+        ],
+        "sharePointLists": [
+          "MatterRegister",
+          "VendorCounterpartyRegister",
+          "SignatoryAuthorityRegister",
+          "ApprovalMatrix"
+        ],
+        "emailProfileKey": "LegalOps",
+        "teamsChannelKeys": [
+          "LegalIntake",
+          "ContractReviews"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": true,
+        "graphConnectorKeys": [
+          "AgreementRepository",
+          "MatterRepository"
+        ]
+      },
+      "workerAgentKeys": [
+        "risk-escalation"
+      ]
+    },
+    {
+      "key": "legal-command-center",
+      "settingsRef": "LegalCommandCenter",
+      "shortName": "Legal Command Center",
+      "fullName": "Legal Command Center Agent",
+      "manifestReferenceId": "legalCommandCenterDeclarativeAgent",
+      "descriptionShort": "Routes legal requests to the right specialist agent.",
+      "descriptionFull": "Acts as the front door for legal users by identifying intent, routing work to the right specialist agent, and summarizing next steps, dependencies, and limitations.",
+      "instructionsFile": "content\\instructions\\legal-command-center.txt",
+      "conversationStarters": [
+        {
+          "title": "Route a legal task",
+          "text": "Help me figure out which legal agent should handle this request."
+        },
+        {
+          "title": "Summarize legal tools",
+          "text": "What legal tasks can this Copilot solution help with?"
+        },
+        {
+          "title": "Triage a request",
+          "text": "Triage this legal request and tell me the next best action."
+        }
+      ],
+      "behavior": {
+        "discourageModelKnowledge": true
+      },
+      "capabilityProfile": {
+        "sharePointLibraries": [
+          "DocumentationAndTestAssets",
+          "Playbooks"
+        ],
+        "sharePointLists": [
+          "AgentCatalogRegister",
+          "ContentStewardshipRegister"
+        ],
+        "enablePeople": true,
+        "includeRelatedPeopleContent": false
+      },
+      "workerAgentKeys": [
+        "contract-review",
+        "nda-triage",
+        "compliance-privacy",
+        "briefing-meeting-prep",
+        "response-drafting",
+        "matter-operations",
+        "risk-escalation"
+      ]
+    }
+  ]
+}

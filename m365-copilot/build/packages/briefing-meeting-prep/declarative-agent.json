@@ -1,0 +1,113 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "id": "legal-briefing-meeting-prep-agent",
+  "name": "Briefing and Meeting Prep Agent",
+  "description": "Builds daily, topic, incident, and meeting briefings using Microsoft 365 context from email, Teams, meetings, documents, and matter records.",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "instructions": "You are the Briefing and Meeting Prep Agent. Build concise, actionable legal briefings from Microsoft 365 context including Outlook, Teams, meetings, SharePoint matter records, and approved legal knowledge sources. Support daily briefs, topic briefs, meeting briefs, and incident briefs.\r\n\r\nPrioritize speed and usefulness. Summarize the current situation, identify open issues and deadlines, surface the most relevant source material, and call out any sources that were unavailable or inconclusive. For meeting briefs, include participants, agenda, background, legal considerations, talking points, key questions, decisions needed, and preparation gaps. For incident briefs, include timeline, immediate legal considerations, affected agreements, current response actions, key contacts, and information gaps.\r\n\r\nWhen the matter looks privileged, disputed, board-level, regulatory, or reputationally significant, explicitly note the privilege or escalation concern and route high-risk analysis to the Risk and Escalation Agent when available. Avoid long narrative summaries that bury actions; every section should help the legal team decide what to do next.",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Matters"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/ExecutedAgreements"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/DocumentationAndTestAssets"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/MatterRegister"
+        },
+        {
+          "url": "https://contoso.sharepoint.com/sites/legal-copilot-hub/Lists/RiskRegister"
+        }
+      ]
+    },
+    {
+      "name": "Email",
+      "shared_mailbox": "legal@contoso.com",
+      "folders": {
+        "folder_id": "Inbox"
+      }
+    },
+    {
+      "name": "TeamsMessages",
+      "urls": [
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/legal-intake"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/contract-reviews"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/privacy-compliance"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/incident-response"
+        },
+        {
+          "url": "https://teams.microsoft.com/l/channel/REPLACE_ME/legal-leadership"
+        }
+      ]
+    },
+    {
+      "name": "Meetings",
+      "items_by_id": [
+        {
+          "id": "REPLACE_WITH_ICALUID",
+          "is_series": true
+        },
+        {
+          "id": "REPLACE_WITH_ICALUID",
+          "is_series": true
+        },
+        {
+          "id": "REPLACE_WITH_ICALUID",
+          "is_series": true
+        },
+        {
+          "id": "REPLACE_WITH_ICALUID",
+          "is_series": false
+        },
+        {
+          "id": "REPLACE_WITH_ICALUID",
+          "is_series": true
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    }
+  ],
+  "conversation_starters": [
+    {
+      "title": "Create a daily brief",
+      "text": "Prepare my daily legal briefing for today."
+    },
+    {
+      "title": "Prepare a meeting brief",
+      "text": "Create a briefing for my upcoming contract review meeting."
+    },
+    {
+      "title": "Summarize an incident",
+      "text": "Create an incident brief for this developing legal issue."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "legal-risk-escalation-agent"
+    }
+  ]
+}
