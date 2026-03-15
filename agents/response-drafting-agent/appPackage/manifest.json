@@ -1,0 +1,34 @@
+{
+  "developer": {
+    "websiteUrl": "https://example.com",
+    "termsOfUseUrl": "https://example.com/terms",
+    "name": "Legal Services",
+    "privacyUrl": "https://example.com/privacy"
+  },
+  "manifestVersion": "devPreview",
+  "name": {
+    "short": "Response Drafting",
+    "full": "Response Drafting Agent"
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "description": {
+    "short": "Generates templated legal responses with escalation checks.",
+    "full": "Generates legal response drafts from approved templates, checks escalation triggers, and prepares follow-up tasks for regulated or sensitive communications."
+  },
+  "id": "${{TEAMS_APP_ID}}",
+  "version": "1.0.0",
+  "accentColor": "#1F4E79",
+  "defaultBlockUntilAdminAction": true,
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "declarativeAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

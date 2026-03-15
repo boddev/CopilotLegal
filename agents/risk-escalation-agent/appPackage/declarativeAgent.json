@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "capabilities": [
+    {
+      "items_by_url": [
+        {
+          "url": "${{SP_SITE_URL}}/Playbooks"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Matters"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/RiskRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/ApprovalMatrix"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/EscalationTriggerRegister"
+        }
+      ],
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "name": "People"
+    }
+  ],
+  "version": "v1.6",
+  "name": "Risk and Escalation Agent",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "instructions": "$[file('instructions.txt')]",
+  "description": "Scores legal risk using a severity by likelihood framework, produces risk memos, and recommends escalation, mitigation, and monitoring actions for legal teams.",
+  "worker_agents": [],
+  "conversation_starters": [
+    {
+      "text": "Score the legal risk in this matter and recommend the escalation path.",
+      "title": "Score legal risk"
+    },
+    {
+      "text": "Create a privileged risk assessment memo for this issue.",
+      "title": "Draft a risk memo"
+    },
+    {
+      "text": "What mitigation options should we consider for this legal risk?",
+      "title": "Review mitigation options"
+    }
+  ]
+}

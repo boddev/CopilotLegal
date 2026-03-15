@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "capabilities": [
+    {
+      "items_by_url": [
+        {
+          "url": "${{SP_SITE_URL}}/NdaStandards"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Playbooks"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/ApprovalMatrix"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/EscalationTriggerRegister"
+        }
+      ],
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "name": "People"
+    }
+  ],
+  "version": "v1.6",
+  "name": "NDA Triage Agent",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "instructions": "$[file('instructions.txt')]",
+  "description": "Rapidly screens NDAs against your standards, classifies them as GREEN, YELLOW, or RED, and recommends routing and counterproposal actions.",
+  "worker_agents": [
+    {
+      "id": "{{RISK_ESCALATION_TITLE_ID}}"
+    }
+  ],
+  "conversation_starters": [
+    {
+      "text": "Screen this NDA and classify it as GREEN, YELLOW, or RED.",
+      "title": "Triage an NDA"
+    },
+    {
+      "text": "What specific NDA issues require counsel review here?",
+      "title": "Explain NDA issues"
+    },
+    {
+      "text": "Suggest fixes for the RED issues in this NDA.",
+      "title": "Prepare counterproposal"
+    }
+  ]
+}

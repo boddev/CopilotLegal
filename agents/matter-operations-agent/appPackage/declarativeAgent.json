@@ -1,0 +1,69 @@
+{
+  "name": "Matter Operations Agent",
+  "instructions": "$[file('instructions.txt')]",
+  "description": "Consolidates agreement status, identifies document gaps, prepares signature-routing packages, and summarizes operational next steps for legal matters.",
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "${{SP_SITE_URL}}/Matters"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/ExecutedAgreements"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/ResponseTemplates"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/MatterRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/VendorCounterpartyRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/SignatoryAuthorityRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/ApprovalMatrix"
+        }
+      ]
+    },
+    {
+      "name": "People",
+      "include_related_content": true
+    },
+    {
+      "name": "GraphConnectors"
+    }
+  ],
+  "conversation_starters": [
+    {
+      "text": "Check the agreement status for this vendor and identify any gaps.",
+      "title": "Check a vendor"
+    },
+    {
+      "text": "Prepare this agreement for signature and highlight blockers.",
+      "title": "Prepare for signature"
+    },
+    {
+      "text": "Summarize the open matter action items and overdue deadlines.",
+      "title": "Summarize matter actions"
+    }
+  ],
+  "version": "v1.6",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "worker_agents": [
+    {
+      "id": "{{RISK_ESCALATION_TITLE_ID}}"
+    }
+  ]
+}

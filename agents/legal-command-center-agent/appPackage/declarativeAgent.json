@@ -1,0 +1,74 @@
+{
+  "name": "Legal Command Center Agent",
+  "instructions": "$[file('instructions.txt')]",
+  "description": "Acts as the front door for legal users by identifying intent, routing work to the right specialist agent, and summarizing next steps, dependencies, and limitations.",
+  "capabilities": [
+    {
+      "name": "OneDriveAndSharePoint",
+      "items_by_url": [
+        {
+          "url": "${{SP_SITE_URL}}/DocumentationAndTestAssets"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Playbooks"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/AgentCatalogRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/ContentStewardshipRegister"
+        }
+      ]
+    },
+    {
+      "name": "People"
+    }
+  ],
+  "conversation_starters": [
+    {
+      "text": "Help me figure out which legal agent should handle this request.",
+      "title": "Route a legal task"
+    },
+    {
+      "text": "What legal tasks can this Copilot solution help with?",
+      "title": "Summarize legal tools"
+    },
+    {
+      "text": "Triage this legal request and tell me the next best action.",
+      "title": "Triage a request"
+    }
+  ],
+  "version": "v1.6",
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "worker_agents": [
+    {
+      "id": "{{CONTRACT_REVIEW_TITLE_ID}}"
+    },
+    {
+      "id": "{{NDA_TRIAGE_TITLE_ID}}"
+    },
+    {
+      "id": "{{COMPLIANCE_PRIVACY_TITLE_ID}}"
+    },
+    {
+      "id": "{{BRIEFING_PREP_TITLE_ID}}"
+    },
+    {
+      "id": "{{RESPONSE_DRAFTING_TITLE_ID}}"
+    },
+    {
+      "id": "{{MATTER_OPERATIONS_TITLE_ID}}"
+    },
+    {
+      "id": "{{RISK_ESCALATION_TITLE_ID}}"
+    }
+  ]
+}

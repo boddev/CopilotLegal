@@ -1,0 +1,97 @@
+{
+  "tiers": {
+    "0": { "name": "Utility Agents", "parallel": true },
+    "1": { "name": "Worker Agents", "parallel": true },
+    "2": { "name": "Orchestrator Agents", "parallel": false }
+  },
+  "agents": [
+    {
+      "id": "risk-escalation",
+      "name": "Risk Escalation",
+      "path": "agents/risk-escalation-agent",
+      "tier": 0,
+      "type": "utility",
+      "workerAgentDeps": [],
+      "titleIdPlaceholder": "RISK_ESCALATION_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "contract-review",
+      "name": "Contract Review",
+      "path": "agents/contract-review-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "CONTRACT_REVIEW_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "nda-triage",
+      "name": "NDA Triage",
+      "path": "agents/nda-triage-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "NDA_TRIAGE_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "compliance-privacy",
+      "name": "Compliance Privacy",
+      "path": "agents/compliance-privacy-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "COMPLIANCE_PRIVACY_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "briefing-prep",
+      "name": "Briefing Prep",
+      "path": "agents/briefing-prep-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "BRIEFING_PREP_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "response-drafting",
+      "name": "Response Drafting",
+      "path": "agents/response-drafting-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "RESPONSE_DRAFTING_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "matter-operations",
+      "name": "Matter Operations",
+      "path": "agents/matter-operations-agent",
+      "tier": 1,
+      "type": "worker",
+      "workerAgentDeps": ["risk-escalation"],
+      "titleIdPlaceholder": "MATTER_OPERATIONS_TITLE_ID",
+      "envFile": "env/.env.prod"
+    },
+    {
+      "id": "legal-command-center",
+      "name": "Legal Command Center",
+      "path": "agents/legal-command-center-agent",
+      "tier": 2,
+      "type": "orchestrator",
+      "workerAgentDeps": [
+        "contract-review",
+        "nda-triage",
+        "compliance-privacy",
+        "briefing-prep",
+        "response-drafting",
+        "matter-operations",
+        "risk-escalation"
+      ],
+      "titleIdPlaceholder": "LEGAL_COMMAND_CENTER_TITLE_ID",
+      "envFile": "env/.env.prod"
+    }
+  ]
+}

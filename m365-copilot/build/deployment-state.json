@@ -1,5 +1,15 @@
 {
   "connectedAgentReferenceMode": "ManifestId",
+  "appIds": {
+    "risk-escalation": "0fbd8523-35ec-4969-84d8-fe21de0e5d4a",
+    "contract-review": "bb071247-cafc-418d-ae7d-db0acee3bf19",
+    "nda-triage": "3882fc3b-cf1b-4c06-b99d-3cadf0db7f19",
+    "compliance-privacy": "864d6674-6a17-4a0b-a1db-1709c192630e",
+    "briefing-meeting-prep": "acccad98-0a20-498b-920d-cf189a53dfdd",
+    "response-drafting": "223c7112-e63e-4e0c-82b0-0e0b7cc251b4",
+    "matter-operations": "d1f9b91c-acde-4a69-9ee9-644150c2d6f5",
+    "legal-command-center": "0b87ace1-ea41-4165-af3a-b5a9812c5bed"
+  },
   "packages": [
     {
       "agentKey": "risk-escalation",
@@ -154,16 +164,6 @@
       "warnings": []
     }
   ],
-  "appIds": {
-    "risk-escalation": "0fbd8523-35ec-4969-84d8-fe21de0e5d4a",
-    "contract-review": "bb071247-cafc-418d-ae7d-db0acee3bf19",
-    "nda-triage": "3882fc3b-cf1b-4c06-b99d-3cadf0db7f19",
-    "compliance-privacy": "864d6674-6a17-4a0b-a1db-1709c192630e",
-    "briefing-meeting-prep": "acccad98-0a20-498b-920d-cf189a53dfdd",
-    "response-drafting": "223c7112-e63e-4e0c-82b0-0e0b7cc251b4",
-    "matter-operations": "d1f9b91c-acde-4a69-9ee9-644150c2d6f5",
-    "legal-command-center": "0b87ace1-ea41-4165-af3a-b5a9812c5bed"
-  },
   "siteUrl": "https://contoso.sharepoint.com/sites/legal-copilot-hub",
-  "generatedOn": "2026-03-09T22:56:29.4557481-05:00"
+  "generatedOn": "2026-03-12T21:55:18.2880080-05:00"
 }

@@ -1,0 +1,34 @@
+{
+  "developer": {
+    "websiteUrl": "https://example.com",
+    "termsOfUseUrl": "https://example.com/terms",
+    "name": "Legal Services",
+    "privacyUrl": "https://example.com/privacy"
+  },
+  "manifestVersion": "devPreview",
+  "name": {
+    "short": "Risk Escalation",
+    "full": "Risk and Escalation Agent"
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "description": {
+    "short": "Scores legal risk and recommends escalation paths.",
+    "full": "Scores legal risk using a severity by likelihood framework, produces risk memos, and recommends escalation, mitigation, and monitoring actions for legal teams."
+  },
+  "id": "${{TEAMS_APP_ID}}",
+  "version": "1.0.0",
+  "accentColor": "#1F4E79",
+  "defaultBlockUntilAdminAction": true,
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "declarativeAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

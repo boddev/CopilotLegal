@@ -1,0 +1,34 @@
+{
+  "developer": {
+    "websiteUrl": "https://example.com",
+    "termsOfUseUrl": "https://example.com/terms",
+    "name": "Legal Services",
+    "privacyUrl": "https://example.com/privacy"
+  },
+  "manifestVersion": "devPreview",
+  "name": {
+    "short": "NDA Triage",
+    "full": "NDA Triage Agent"
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/vDevPreview/MicrosoftTeams.schema.json",
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "description": {
+    "short": "Rapidly classifies NDAs for approval or escalation.",
+    "full": "Rapidly screens NDAs against your standards, classifies them as GREEN, YELLOW, or RED, and recommends routing and counterproposal actions."
+  },
+  "id": "${{TEAMS_APP_ID}}",
+  "version": "1.0.0",
+  "accentColor": "#1F4E79",
+  "defaultBlockUntilAdminAction": true,
+  "copilotAgents": {
+    "declarativeAgents": [
+      {
+        "id": "declarativeAgent",
+        "file": "declarativeAgent.json"
+      }
+    ]
+  }
+}

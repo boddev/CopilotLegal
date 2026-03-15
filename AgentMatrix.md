@@ -1,5 +1,7 @@
 # Agent Communication Matrix
 
+> 100% M365 Copilot native — all agents are declarative, no backend code required.
+
 ## Orchestrator Agent (Tier 3)
 
 | Agent | Capabilities | MCP Data Sources | Agent Dependencies |

@@ -959,18 +959,14 @@ function Get-LegalCopilotPnPConnectionParameters {
         [Parameter(Mandatory)]
         [string]$Url,
 
-        [Parameter(Mandatory)]
-        [string[]]$Scopes
+        # Scopes accepted for documentation/logging but not passed to Connect-PnPOnline
+        # (PnP.PowerShell 2.x+ manages permissions via the Entra ID app registration)
+        [string[]]$Scopes = @()
     )
 
     $parameters = @{
         Url = $Url
         Interactive = $true
-    }
-
-    $distinctScopes = @($Scopes | Where-Object { Test-LegalCopilotHasText -Value $_ } | Select-Object -Unique)
-    if ($distinctScopes.Count -gt 0) {
-        $parameters.Scopes = $distinctScopes
     }
 
     $clientId = $null

@@ -1,0 +1,60 @@
+{
+  "instructions": "$[file('instructions.txt')]",
+  "conversation_starters": [
+    {
+      "title": "Create a daily brief",
+      "text": "Prepare my daily legal briefing for today."
+    },
+    {
+      "title": "Prepare a meeting brief",
+      "text": "Create a briefing for my upcoming contract review meeting."
+    },
+    {
+      "title": "Summarize an incident",
+      "text": "Create an incident brief for this developing legal issue."
+    }
+  ],
+  "worker_agents": [
+    {
+      "id": "{{RISK_ESCALATION_TITLE_ID}}"
+    }
+  ],
+  "disclaimer": {
+    "text": "Disclaimer: This agent assists with legal workflows but does not provide legal advice. Always verify conclusions with qualified legal professionals. AI-generated analysis should be reviewed by licensed attorneys before being relied upon for legal decisions."
+  },
+  "$schema": "https://developer.microsoft.com/json-schemas/copilot/declarative-agent/v1.6/schema.json",
+  "version": "v1.6",
+  "behavior_overrides": {
+    "special_instructions": {
+      "discourage_model_knowledge": true
+    }
+  },
+  "description": "Builds daily, topic, incident, and meeting briefings using Microsoft 365 context from email, Teams, meetings, documents, and matter records.",
+  "name": "Briefing and Meeting Prep Agent",
+  "capabilities": [
+    {
+      "items_by_url": [
+        {
+          "url": "${{SP_SITE_URL}}/Matters"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/ExecutedAgreements"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/DocumentationAndTestAssets"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/MatterRegister"
+        },
+        {
+          "url": "${{SP_SITE_URL}}/Lists/RiskRegister"
+        }
+      ],
+      "name": "OneDriveAndSharePoint"
+    },
+    {
+      "include_related_content": true,
+      "name": "People"
+    }
+  ]
+}
